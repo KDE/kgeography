@@ -563,7 +563,7 @@ guide the parent/teacher on how to help the child using it.
 >Местоположение ...</guibutton
 >, а в других типах упражнений — нет. Установка значения <userinput
 >no</userinput
-> означает, что область будет представлена во всех режимах (просмотр и упражнения). Тег яаляется необязательным, поэтому если тега <sgmltag class="starttag"
+> означает, что область будет представлена во всех режимах (просмотр и упражнения). Тег является необязательным, поэтому если тега <sgmltag class="starttag"
 >ignore</sgmltag
 > нет, подразумевается, что он указан в режиме <userinput
 >no</userinput
@@ -982,7 +982,7 @@ guide the parent/teacher on how to help the child using it.
 <para
 ><action
 >Отображает</action
-> имя автора, создвшего текущую карту.</para>
+> имя автора, создавшего текущую карту.</para>
 </listitem>
 </varlistentry>
 </variablelist>

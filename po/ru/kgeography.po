@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: kgeography\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-30 00:41+0000\n"
-"PO-Revision-Date: 2024-05-12 16:08+0300\n"
+"PO-Revision-Date: 2026-12-19 09:16+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -16283,7 +16283,7 @@ msgstr "Вустершир"
 #, kde-format
 msgctxt "great-britain_counties.kgm"
 msgid "Worcester"
-msgstr "Вустeр"
+msgstr "Вустер"
 
 #: great-britain_counties.kgm:379
 #, kde-format
@@ -22823,7 +22823,7 @@ msgstr "Вер&хний левый угол"
 #: kgeographyoptions.ui:30
 #, kde-format
 msgid "&Top"
-msgstr "&Cверху"
+msgstr "&Сверху"
 
 #. i18n: ectx: property (text), widget (QRadioButton, toprightRadio)
 #: kgeographyoptions.ui:37
@@ -24979,7 +24979,7 @@ msgstr "Сан-Сальвадор"
 #, kde-format
 msgctxt "ncamerica.kgm"
 msgid "The United States of America"
-msgstr "Соединенные Штаты Америки"
+msgstr "Соединённые Штаты Америки"
 
 #: ncamerica.kgm:57
 #, kde-format
@@ -32542,7 +32542,7 @@ msgstr "Галисия"
 #, kde-format
 msgctxt "spain.kgm"
 msgid "Santiago de Compostela"
-msgstr "Сантьаго де Компостела"
+msgstr "Сантьяго де Компостела"
 
 #: spain.kgm:156
 #, kde-format
@@ -40727,7 +40727,7 @@ msgstr "Португалия"
 #, kde-format
 msgctxt "world.kgm"
 msgid "Lisbon"
-msgstr "Лисабон"
+msgstr "Лиссабон"
 
 #: world.kgm:936
 #, kde-format
@@ -40907,7 +40907,7 @@ msgstr "Сан-Сальвадор"
 #, kde-format
 msgctxt "world.kgm"
 msgid "The United States of America"
-msgstr "Соединенные Штаты Америки"
+msgstr "Соединённые Штаты Америки"
 
 #: world.kgm:1087
 #, kde-format
