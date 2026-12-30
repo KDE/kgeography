@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-30 00:41+0000\n"
-"PO-Revision-Date: 2026-08-06 20:33+0300\n"
+"PO-Revision-Date: 2026-12-30 00:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -24,12 +24,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Serdar SOYTETİR, Renan Çakırerk, Emir SARI"
+msgstr "Serdar SOYTETİR, Renan ÇAKIRERK, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -22568,7 +22568,7 @@ msgstr ""
 #: kgeography.cpp:64
 #, kde-format
 msgid "&Place Regions in the Map"
-msgstr "Bölgeleri &Haritada Göster"
+msgstr "Bölgeleri &Haritaya Yerleştir"
 
 #: kgeography.cpp:65
 #, kde-format
@@ -22632,7 +22632,7 @@ msgstr "&Yakınlaştır"
 #: kgeography.cpp:119
 #, kde-format
 msgid "&Original Size"
-msgstr "&Gerçek Boyut"
+msgstr "&Özgün Boyut"
 
 #: kgeography.cpp:124
 #, kde-format
@@ -22687,7 +22687,7 @@ msgstr "%1 &Konumu"
 #: kgeography.cpp:423
 #, kde-format
 msgid "&Place %1 in the Map"
-msgstr "Haritada &Göster: %1"
+msgstr "&Haritaya Yerleştir: %1"
 
 #: kgeography.cpp:426
 #, kde-format
@@ -22733,7 +22733,7 @@ msgstr "Son açılan harita"
 #: kgeography.kcfg:12
 #, kde-format
 msgid "Placement alignment of the question"
-msgstr "Sorunun hizlama yerleşimi"
+msgstr "Sorunun hizalama yerleşimi"
 
 #. i18n: ectx: label, entry (waitsForValidation), group (general)
 #: kgeography.kcfg:27
@@ -22873,14 +22873,14 @@ msgstr "Fare hareketinde harita araç ipucunu &taşı"
 msgid ""
 "Choose if you want to keep current divisions colors or have random colors."
 msgstr ""
-"Geçerli bölüm renklerini korumak veya rasgele renk kullanmak istiyorsanız "
+"Geçerli bölüm renklerini korumak veya rastgele renk kullanmak istiyorsanız "
 "seçin."
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_colorDisguise)
 #: kgeographyoptions.ui:125
 #, kde-format
 msgid "Map divisions colors"
-msgstr "Harita bölümler rengi"
+msgstr "Harita bölümlerinin renkleri"
 
 #. i18n: ectx: property (text), widget (QRadioButton, noColorDisguiseRadio)
 #: kgeographyoptions.ui:131
@@ -28360,7 +28360,7 @@ msgstr "Lütfen haritada konumlandırın:<br/><b>%1</b>"
 #, kde-format
 msgctxt "@title"
 msgid "Place %1 in Map"
-msgstr "Haritada %1 ögesini bul"
+msgstr "Haritaya Yerleştir: %1"
 
 #: poland.kgm:5
 #, kde-format
